@@ -1,0 +1,9 @@
+<resources>
+    <dimen name="fab_margin">200dp</dimen>
+    <dimen name="main_data_size">120sp</dimen>
+    <dimen name="bp_data_size">80sp</dimen>
+    <dimen name="main_data_width">380dp</dimen>
+    <dimen name="main_record_width">320dp</dimen>
+    <dimen name="title_margin_top">30dp</dimen>
+    <dimen name="wave_view_width">700dp</dimen>
+</resources>

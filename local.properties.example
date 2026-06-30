@@ -1,0 +1,10 @@
+# Copy these entries into local.properties on your own machine.
+# Do not commit local.properties because it may contain private SDK paths and secrets.
+
+# Android SDK path example:
+# sdk.dir=C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+
+QIANFAN_ACCESS_KEY=
+QIANFAN_SECRET_KEY=
+TENCENT_ASR_SECRET_ID=
+TENCENT_ASR_SECRET_KEY=

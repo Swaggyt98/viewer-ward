@@ -1,0 +1,44 @@
+# Android / Gradle build output
+.gradle/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ local files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Local machine configuration
+local.properties
+
+# Signing keys and credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+app/src/main/assets/auth.properties
+
+# Generated packages and mapping files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+mapping.txt
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+hs_err_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep the Gradle wrapper checked in
+!gradle/wrapper/gradle-wrapper.jar

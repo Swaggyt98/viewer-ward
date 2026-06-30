@@ -1,0 +1,67 @@
+package com.zosoftware.solid;
+
+import android.app.Activity;
+import android.app.Application;
+import android.content.ContentResolver;
+import android.content.Context;
+import android.provider.Settings;
+
+import com.zosoftware.solid.utils.MqttManager;
+import com.zosoftware.solid.utils.TTSUtils;
+
+public class MyApplication extends Application {
+    private static Activity currentActivity;
+    private static Context currentContext;
+    private static MqttManager mqttManager;
+    private static String clientId;
+    @Override
+    public void onCreate() {
+        super.onCreate();
+//        if (clientId == null) {
+//            clientId = generateRandomClientId();
+//        }
+        clientId = getAndroidId();
+        mqttManager = MqttManager.getInstance(
+                "tcp://47.109.196.210:1883",
+                "admin1",
+                "admin1",
+                clientId,
+                "test/1",
+                "test/ble"
+        );
+        mqttManager.initMqttClient(getApplicationContext());
+        TTSUtils.initTTS(this);
+    }
+    // 获取 Android ID
+    private String getAndroidId() {
+        ContentResolver contentResolver = getContentResolver();
+        return Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID);
+    }
+    private String generateRandomClientId() {
+        String prefix = "mqttx_";
+        String characters = "abcdefghijklmnopqrstuvwxyz"; // 字符集
+        StringBuilder sb = new StringBuilder();
+        java.util.Random random = new java.util.Random();
+        for (int i = 0; i < 8; i++) {
+            int index = random.nextInt(characters.length());
+            sb.append(characters.charAt(index));
+        }
+        return prefix + sb;
+    }
+    public static MqttManager getMqttManager() {
+        return mqttManager;
+    }
+    public static void setCurrentActivityContext(Activity activity, Context context) {
+        currentActivity = activity;
+        currentContext = context;
+    }
+
+    public static Activity getCurrentActivity() {
+        return currentActivity;
+    }
+
+    public static Context getCurrentContext() {
+        return currentContext;
+    }
+
+}

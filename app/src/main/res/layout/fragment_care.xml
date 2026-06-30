@@ -1,0 +1,1062 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.home.care.CareFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:background="@color/bgs1"
+            android:padding="3sp"
+            android:orientation="horizontal"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:background="@color/bgs1"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="100sp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="2sp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="姓名"
+                        android:textAlignment="center"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/username"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:background="@drawable/underline"
+                        android:text=" "
+                        android:textColor="#FFFFFF"
+                        android:gravity="center"
+                        android:textAlignment="center"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="100sp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="2sp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="性别"
+                        android:textAlignment="center"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/gender"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:background="@drawable/underline"
+                        android:textColor="#FFFFFF"
+                        android:gravity="center"
+                        android:text=" "
+                        android:textAlignment="center"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="100sp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="2sp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="年龄"
+                        android:textAlignment="center"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/age"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:background="@drawable/underline"
+                        android:textColor="#FFFFFF"
+                        android:gravity="center"
+                        android:text=" "
+                        android:textAlignment="center"
+                        android:textSize="19.5sp" />
+                </LinearLayout>
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="100sp"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:orientation="vertical"-->
+<!--                    android:padding="2sp">-->
+
+<!--                    <TextView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="责任护士"-->
+<!--                        android:textAlignment="center"-->
+<!--                        android:textSize="14sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/dutynurse"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="30dp"-->
+<!--                        android:background="@drawable/underline"-->
+<!--                        android:textColor="#FFFFFF"-->
+<!--                        android:gravity="center"-->
+<!--                        android:text=" "-->
+<!--                        android:textAlignment="center"-->
+<!--                        android:textSize="18sp" />-->
+<!--                </LinearLayout>-->
+
+                <LinearLayout
+                    android:layout_width="100sp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="2sp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="科室"
+                        android:textAlignment="center"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/department"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:background="@drawable/underline"
+                        android:gravity="center"
+                        android:text=" "
+                        android:textAlignment="center"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="100sp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="2sp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="血型"
+                        android:textAlignment="center"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/bloodtype"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:background="@drawable/underline"
+                        android:textColor="#FFFFFF"
+                        android:gravity="center"
+                        android:text=" "
+                        android:textAlignment="center"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="100sp"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:orientation="vertical"-->
+<!--                    android:padding="2sp">-->
+
+<!--                    <TextView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="病房号"-->
+<!--                        android:textAlignment="center"-->
+<!--                        android:textSize="14sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/wardnum"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="30dp"-->
+<!--                        android:background="@drawable/underline"-->
+<!--                        android:textColor="#FFFFFF"-->
+<!--                        android:gravity="center"-->
+<!--                        android:text=" "-->
+<!--                        android:textAlignment="center"-->
+<!--                        android:textSize="19.5sp" />-->
+<!--                </LinearLayout>-->
+
+                <LinearLayout
+                    android:layout_width="100sp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="2sp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="床号"
+                        android:textAlignment="center"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/bednum"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:background="@drawable/underline"
+                        android:textColor="#FFFFFF"
+                        android:gravity="center"
+                        android:text=" "
+                        android:textAlignment="center"
+                        android:textSize="19.5sp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:orientation="horizontal"
+                android:layout_marginLeft="5sp"
+
+                android:layout_height="match_parent">
+                <LinearLayout
+                    android:id="@+id/sendmessage"
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10sp"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:layout_width="30sp"
+                        android:src="@drawable/update"
+                        android:layout_height="30sp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:text="数据上传"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/bptest"
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10sp"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:layout_width="30sp"
+                        android:src="@drawable/blood1"
+                        android:layout_height="30sp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:text="测量血压"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/networksetting"
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginLeft="10sp"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:layout_width="30sp"
+                        android:src="@drawable/network"
+                        android:layout_height="30sp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:text="网络设置"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/systemsetting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10sp"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="30sp"
+                        android:layout_height="30sp"
+                        android:src="@drawable/system" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="阈值设置" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/mewscalculate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10sp"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="30sp"
+                        android:layout_height="30sp"
+                        android:src="@drawable/mews" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="MEWS评分" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/gcscalculate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10sp"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="30sp"
+                        android:layout_height="30sp"
+                        android:src="@drawable/gcs" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="GCS评分" />
+                </LinearLayout>
+
+<!--                <LinearLayout-->
+<!--                    android:id="@+id/anaesthetize"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_marginLeft="10sp"-->
+<!--                    android:gravity="center"-->
+<!--                    android:layout_gravity="center"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <ImageView-->
+<!--                        android:layout_width="30sp"-->
+<!--                        android:layout_height="30sp"-->
+<!--                        android:src="@drawable/anaesthetize2" />-->
+
+<!--                    <TextView-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="麻醉监护" />-->
+
+<!--                </LinearLayout>-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1" />
+                    <TextView
+                        android:id="@+id/mqtt_state"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:gravity="center"
+                        android:text="v1.2" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_margin="2sp"
+            android:background="#000000"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="2sp"
+                    android:layout_weight="1"
+
+                    android:background="@drawable/underline"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/underline"
+                        android:orientation="horizontal"
+                        android:padding="5sp">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="心电：" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:id="@+id/sensor1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+                            <TextView
+                                android:id="@+id/sensor1text"
+                                android:layout_width="@dimen/wave_view_width"
+                                android:layout_height="wrap_content"
+                                android:text="未连接心电传感器"
+                                android:gravity="center"
+                                android:textColor="#fff000"
+                                android:textSize="40dp"/>
+                        </LinearLayout>
+                        <com.github.mikephil.charting.charts.LineChart
+                            android:id="@+id/wave_view1"
+                            android:layout_width="@dimen/wave_view_width"
+                            android:visibility="visible"
+                            android:layout_height="match_parent" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <Button
+                                android:id="@+id/freeze1"
+                                android:layout_width="60dp"
+                                android:background="@drawable/underline"
+                                android:layout_height="35dp"
+                                android:layout_margin="8sp"
+                                android:textSize="16sp"
+                                android:text="冻结"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="2sp"
+                    android:layout_weight="1"
+
+                    android:background="@drawable/underline"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/underline"
+                        android:orientation="horizontal"
+                        android:padding="5sp">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="呼吸：" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:id="@+id/sensor2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+                            <TextView
+                                android:id="@+id/sensor2text"
+                                android:layout_width="@dimen/wave_view_width"
+                                android:layout_height="wrap_content"
+                                android:text="未连接心电传感器"
+                                android:gravity="center"
+                                android:textColor="#fff000"
+                                android:textSize="40dp"/>
+                        </LinearLayout>
+                        <com.github.mikephil.charting.charts.LineChart
+                            android:id="@+id/wave_view2"
+                            android:layout_width="@dimen/wave_view_width"
+                            android:layout_height="match_parent" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <Button
+                                android:id="@+id/freeze2"
+                                android:layout_width="60dp"
+                                android:background="@drawable/underline"
+                                android:layout_height="35dp"
+                                android:layout_margin="8sp"
+                                android:textSize="16sp"
+                                android:text="冻结"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="2sp"
+                    android:layout_weight="1"
+
+                    android:background="@drawable/underline"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/underline"
+                        android:orientation="horizontal"
+                        android:padding="5sp">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="脉搏：" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:id="@+id/sensor3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+                            <TextView
+                                android:id="@+id/sensor3text"
+                                android:layout_width="@dimen/wave_view_width"
+                                android:layout_height="wrap_content"
+                                android:text="未连接血氧传感器"
+                                android:gravity="center"
+                                android:textColor="#fff000"
+                                android:textSize="40dp"/>
+                        </LinearLayout>
+                        <com.github.mikephil.charting.charts.LineChart
+                            android:id="@+id/wave_view3"
+                            android:layout_width="@dimen/wave_view_width"
+                            android:layout_height="match_parent" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <Button
+                                android:id="@+id/freeze3"
+                                android:layout_width="60dp"
+                                android:background="@drawable/underline"
+                                android:layout_height="35dp"
+                                android:layout_margin="8sp"
+                                android:textSize="16sp"
+                                android:text="冻结"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="@dimen/main_data_width"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="2sp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_weight="1"
+
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:padding="2sp">
+
+                    <LinearLayout
+                        android:layout_width="115dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:padding="2sp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|start"
+                            android:layout_marginTop="@dimen/title_margin_top"
+                            android:text="心率/bpm"
+                            android:textSize="20dp"
+                            android:textColor="#90EE90" />
+
+                        <TextView
+                            android:id="@+id/hr_max"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:text="100"
+                            android:textColor="#90EE90" />
+                        <TextView
+                            android:id="@+id/hr_min"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:text="50"
+                            android:textColor="#90EE90" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/bpm"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="top|right"
+                        android:includeFontPadding="false"
+                        android:text="HR"
+                        android:textColor="#90EE90"
+                        android:textSize="@dimen/main_data_size" />
+                    <TextView
+                        android:visibility="gone"
+                        android:id="@+id/hrsensor"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:text="未连接血氧传感器"
+                        android:textColor="#fff000"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_weight="1"
+
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:padding="2sp">
+
+
+                    <LinearLayout
+                        android:layout_width="115dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:padding="2sp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|start"
+                            android:layout_marginTop="@dimen/title_margin_top"
+                            android:text="体温/℃"
+                            android:textColor="#FFFFFF"
+                            android:textSize="20dp" />
+
+                        <TextView
+                            android:id="@+id/tp_max"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:textColor="#FFFFFF"
+                            android:text="37.2" />
+                        <TextView
+                            android:id="@+id/tp_min"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:textColor="#FFFFFF"
+                            android:text="36.0" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/temp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="top|right"
+                        android:includeFontPadding="false"
+                        android:text="TP"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/main_data_size"/>
+                    <TextView
+                        android:visibility="gone"
+                        android:id="@+id/tpsensor"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:text="未连接体温传感器"
+                        android:textColor="#fff000"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_weight="1"
+
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:padding="2sp">
+
+
+                    <LinearLayout
+                        android:layout_width="115dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:padding="2sp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|start"
+                            android:layout_marginTop="@dimen/title_margin_top"
+                            android:text="呼吸率/rpm"
+                            android:textColor="#FFFF00"
+                            android:textSize="20dp" />
+
+                        <TextView
+                            android:id="@+id/rpm_max"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:textColor="#FFFF00"
+                            android:text="30" />
+                        <TextView
+                            android:id="@+id/rpm_min"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:textColor="#FFFF00"
+                            android:text="12" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/rpm"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center"
+                        android:gravity="top|right"
+                        android:includeFontPadding="false"
+                        android:text="RR"
+                        android:textColor="#FFFF00"
+                        android:textSize="@dimen/main_data_size" />
+                    <TextView
+                        android:visibility="gone"
+                        android:id="@+id/rrsensor"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:text="未连接心电传感器"
+                        android:textColor="#fff000"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_weight="1"
+
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:padding="2sp">
+
+                    <LinearLayout
+                        android:layout_width="115dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:padding="2sp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|start"
+                            android:layout_marginTop="@dimen/title_margin_top"
+                            android:text="血氧/%"
+                            android:textColor="#87CEEB"
+                            android:textSize="20dp" />
+
+                        <TextView
+                            android:id="@+id/bo_max"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:textColor="#87CEEB"
+                            android:text="100" />
+                        <TextView
+                            android:id="@+id/bo_min"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:textColor="#87CEEB"
+                            android:text="95" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/bo"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center"
+                        android:gravity="top|right"
+                        android:includeFontPadding="false"
+                        android:text="BO"
+                        android:textColor="#87CEEB"
+                        android:textSize="@dimen/main_data_size" />
+                    <TextView
+                        android:visibility="gone"
+                        android:id="@+id/bosensor"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:text="未连接血氧传感器"
+                        android:textColor="#fff000"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_weight="1.5"
+                    android:orientation="vertical"
+                    android:padding="2sp">
+
+<!--                    <TextView-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_gravity="top|start"-->
+<!--                        android:textColor="#d2691e"-->
+<!--                        android:text="血压 mmgh "-->
+<!--                        android:textSize="20dp" />-->
+<!--                    <TextView-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_gravity="top|start"-->
+<!--                        android:textColor="#d2691e"-->
+<!--                        android:text="139"/>-->
+<!--                    <TextView-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_gravity="top|start"-->
+<!--                        android:textColor="#d2691e"-->
+<!--                        android:text="90"/>-->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="2sp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|start"
+                            android:text="血压/mmHg"
+                            android:textColor="#d2691e"
+                            android:textSize="20dp" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="top|left"
+                            android:orientation="horizontal">
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:gravity="center"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:id="@+id/sbp_max"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="top|end"
+                                    android:textColor="#d2691e"
+                                    android:text="139" />
+                                <TextView
+                                    android:id="@+id/sbp_min"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="top|end"
+                                    android:textColor="#d2691e"
+                                    android:text="90" />
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/sbp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="5dp"
+                                android:layout_gravity="center"
+                                android:gravity="top"
+                                android:includeFontPadding="false"
+                                android:text="118/"
+                                android:textColor="#d2691e"
+                                android:textSize="@dimen/bp_data_size" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:gravity="center"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:id="@+id/dbp_max"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="top|end"
+                                    android:textColor="#d2691e"
+                                    android:text="89" />
+                                <TextView
+                                    android:id="@+id/dbp_min"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="top|end"
+                                    android:textColor="#d2691e"
+                                    android:text="60" />
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/dbp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginStart="5dp"
+                                android:gravity="top"
+                                android:includeFontPadding="false"
+                                android:text="76"
+                                android:textColor="#d2691e"
+                                android:textSize="@dimen/bp_data_size" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="10dp"
+                                android:gravity="bottom"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:id="@+id/map_max"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="top|end"
+                                    android:textColor="#d2691e"
+                                    android:text="105"
+                                    android:textSize="10dp"/>
+                                <TextView
+                                    android:id="@+id/map_min"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="top|end"
+                                    android:textColor="#d2691e"
+                                    android:text="70"
+                                    android:textSize="10dp"/>
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/map"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:gravity="bottom"
+                                android:includeFontPadding="false"
+                                android:text="(90)"
+                                android:textColor="#d2691e"
+                                android:textSize="21dp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:visibility="gone">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:gravity="top|left"
+                                android:includeFontPadding="false"
+                                android:text="上次采集："
+                                android:textSize="15sp" />
+
+                            <TextView
+                                android:id="@+id/time_history"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:gravity="top|left"
+                                android:includeFontPadding="false"
+                                android:text="2025/4/29 14:13"
+                                android:textSize="15sp" />
+
+                            <TextView
+                                android:id="@+id/bp_history"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="20dp"
+                                android:gravity="top|left"
+                                android:includeFontPadding="false"
+                                android:text="128/91"
+                                android:textSize="15sp" />
+
+                            <TextView
+                                android:id="@+id/map_history"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="3dp"
+                                android:gravity="top|left"
+                                android:includeFontPadding="false"
+                                android:text="(90)"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</FrameLayout>
