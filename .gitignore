@@ -6,6 +6,11 @@ captures/
 .externalNativeBuild/
 .cxx/
 
+# Gradle包装器
+gradle/
+gradlew
+gradlew.bat
+
 # Android Studio / IntelliJ local files
 .idea/
 *.iml
